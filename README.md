@@ -173,6 +173,7 @@ Short summaries of real failures and how they were diagnosed. This is the part o
 | [Runbooks](docs/runbooks/) | Backup and restore, monthly maintenance, UPS recovery, and safe remote-shell habits |
 | [Hosts](docs/hosts/) | Each machine's role, hardware, OS and configuration choices |
 | [Services](docs/services/) | How each service is deployed, backed up and monitored, with design decisions and gotchas |
+| [Projects](projects/) | Build write-ups: [10" server rack](projects/server-rack/), [in-wall Ethernet](projects/in-wall-ethernet/), [Elo Home Assistant panel](projects/elo-ha-panel/) |
 
 ---
 
@@ -184,7 +185,7 @@ Linux administration (Debian, Ubuntu, Fedora Atomic) · Proxmox VE · Docker and
 
 ## Roadmap
 
-- **Rack-mount the lab** in a 10-inch mini rack for airflow and cable management
+- ~~**Rack-mount the lab** in a 10-inch mini rack for airflow and cable management~~ Done October 2026: see [the rack build](projects/server-rack/)
 - **Out-of-band console access** to the Proxmox host with an IP-KVM
 - **Managed switch and VLANs** to move IoT devices onto their own segment
 - **B2 object versioning** so an accidental deletion has a grace period before it propagates offsite
