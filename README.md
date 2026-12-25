@@ -174,6 +174,7 @@ Short summaries of real failures and how they were diagnosed. This is the part o
 | [Hosts](docs/hosts/) | Each machine's role, hardware, OS and configuration choices |
 | [Services](docs/services/) | How each service is deployed, backed up and monitored, with design decisions and gotchas |
 | [Projects](projects/) | Build write-ups: [10" server rack](projects/server-rack/), [in-wall Ethernet](projects/in-wall-ethernet/), [Elo Home Assistant panel](projects/elo-ha-panel/) |
+| [Just for fun](projects/keyboard-switch-swap/) | Swapping all 87 switches on my mechanical keyboard |
 
 ---
 
