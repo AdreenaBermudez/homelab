@@ -7,13 +7,13 @@
 - type: horizontal-stack
   cards:
     - type: button
-      entity: switch.adreenas_light_socket_1
-      name: Adreena
+      entity: switch.lamp_1_socket_1
+      name: Lamp 1
       icon: mdi:lamp
       show_state: false
     - type: button
-      entity: switch.patricias_light_socket_1
-      name: Patricia
+      entity: switch.lamp_2_socket_1
+      name: Lamp 2
       icon: mdi:lamp
       show_state: false
     - type: button
